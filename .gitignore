@@ -1,0 +1,7 @@
+kirana_data.xlsx
+kirana_data.xlsx.tmp
+kirana_data.xlsx.broken
+__pycache__/
+build/
+dist/
+*.spec
