@@ -20,6 +20,3 @@ built with Python and Tkinter. No extra installs needed.
 - F2: Scanner
 - F3: Billing
 
-## Screenshots
-![Dashboard](screenshots/dashboard.png)
-![Billing](screenshots/billing.png)
